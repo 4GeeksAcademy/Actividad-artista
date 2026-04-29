@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tattoo Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+    <header>
+        <div class="container nav-inner">
+            <a href="#home" class="brand"><span>Angilla</span> Tattoo</a>
+            <nav class="nav-links">
+                <a href="#about">Estudio</a>
+                <a href="#gallery">Galería</a>
+                <a href="#reviews">Reseñas</a>
+                <a href="#contact">Contacto</a>
+                 <a href="#location">Ubicación</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar modo">Modo claro</button>
+            <a href="https://wa.me/59812345678" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path fill="currentColor" d="M20.52 3.48a11.92 11.92 0 0 0-16.86 16.86L3 21.9l1.62-.43a11.92 11.92 0 0 0 15.9-17.99ZM12 21.63a9.69 9.69 0 0 1-5.12-1.44l-.36-.22-3.04.8.81-3.02-.23-.37A9.68 9.68 0 1 1 12 21.63Zm5.3-7.86c-.18-.09-1.07-.53-1.24-.59-.17-.06-.3-.09-.43.09-.14.18-.56.59-.69.71-.12.12-.24.14-.44.05-.2-.09-.85-.31-1.62-.99-.6-.53-1.01-1.19-1.13-1.38-.12-.18-.01-.27.08-.36.08-.08.18-.2.27-.3.09-.1.12-.18.18-.3.06-.12.03-.23-.01-.32-.04-.09-.43-1.03-.59-1.41-.16-.37-.32-.32-.44-.32h-.38c-.12 0-.3.04-.46.23-.17.19-.65.63-.65 1.54 0 .91.67 1.79.76 1.91.08.12 1.32 2.1 3.2 2.95.45.19.8.3 1.07.38.45.13.86.11 1.18.07.36-.05 1.07-.44 1.22-.86.15-.42.15-.78.11-.86-.04-.08-.16-.12-.34-.2Z"/>
+                </svg>
+            </a>
+            <button class="burger" aria-label="Abrir menú" id="burgerBtn">
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about">Estudio</a>
+            <a href="#gallery">Galería</a>
+            <a href="#reviews">Reseñas</a>
+            <a href="#contact">Contacto</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">Black Ink Experience</span>
+                <h1 class="hero-title"><strong>Tattoo</strong> Studio</h1>
+                <p class="hero-copy">Diseño corporal con identidad, trazos seguros y una atmósfera underground. Mejoramos tu estilo con tatuajes propios, personalizados y con actitud.</p>
+                <div class="hero-buttons">
+                    <a class="btn" href="#contact">Reserva tu sesión</a>
+                    <a class="btn" href="#gallery">Ver galería</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-glow"></div>
+                <div class="hero-banner">
+                    <h3>Estudio Premium</h3>
+                    <p>Ambiente privado, materiales esterilizados y artistas especializados en fineline, neotradicional y blackwork.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-title">Sobre el estudio</div>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <h2>Tu proyecto, nuestra tinta</h2>
+                    <p>En Angilla Tattoo trabajamos con clientes que buscan una pieza única y artesanal. Nuestro estudio combina tradición y estilo contemporáneo para entregarte un tatuaje con presencia.</p>
+                    <ul>
+                        <li>Diseños personalizados y asesoría visual</li>
+                        <li>Técnicas avanzadas y cuidados profesionales</li>
+                        <li>Espacio oscuro, exclusivo y lleno de energía</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <div class="tag">Reserva abierta</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="section-title">Galería destacada</div>
+            <div class="gallery-grid">
+                <div class="gallery-card" style="background-image: url('https://miro.medium.com/v2/resize:fit:1100/format:webp/1*cNAsQonQNisFmaPH9aqebw.jpeg');">
+                    <div class="gallery-copy">Blackwork</div>
+                </div>
+                <div class="gallery-card" style="background-image: url('https://www.tatuajesmalaga.net/wp-content/uploads/2024/05/tatuaje-realista-brazo-ojos-tigre.webp');">
+                    <div class="gallery-copy">Realismo</div>
+                </div>
+                <div class="gallery-card" style="background-image: url('https://www.tattoolife.com/wp-content/uploads/2025/11/Tattoo-by-Mystik-@mystiktatoos.jpg');">
+                    <div class="gallery-copy">Lettering</div>
+                </div>
+                <div class="gallery-card" style="background-image: url('https://www.nolandtattooparlour.com/wp-content/uploads/2023/09/no-land-tattoo-parlour-valencia-tatuajes-abel-samaruc-neotradicional-biomecanico-japones-oriental-newschool-biomechanic-black-and-grey-pecho.jpg');">
+                    <div class="gallery-copy">Neotradicional</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="location">
+            <div class="section-title">Ubicación</div>
+            <div class="map-card">
+                <iframe src="https://maps.google.com/maps?q=18%20de%20julio%201344%20Montevideo%20Uruguay&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="section-title">Reseñas</div>
+            <div class="reviews-grid">
+                <article class="reviews-card">
+                    <h4>Una experiencia brutal</h4>
+                    <p>El equipo supo interpretar mi idea y la convirtió en algo mejor. El estudio está impecable y el resultado fue mejor de lo que esperaba.</p>
+                    <div class="reviews-meta">
+                        <div class="avatar">M</div>
+                        <div class="meta-info">
+                            <span class="name">Marta R.</span>
+                            <span class="role">Cliente satisfecho</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="reviews-card">
+                    <h4>Calidad y actitud</h4>
+                    <p>El artista supo guiarme con propuestas originales y trabajó cada detalle con paciencia. Definitivamente vuelvo para el próximo tatuaje.</p>
+                    <div class="reviews-meta">
+                        <div class="avatar">J</div>
+                        <div class="meta-info">
+                            <span class="name">Juan P.</span>
+                            <span class="role">Tatuaje completo</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="reviews-card">
+                    <h4>Ambiente único</h4>
+                    <p>El espacio oscuro y moderno hace que todo el proceso sea más especial. Excelente trato y resultados con trazos limpios.</p>
+                    <div class="reviews-meta">
+                        <div class="avatar">L</div>
+                        <div class="meta-info">
+                            <span class="name">Laura S.</span>
+                            <span class="role">Arte corporal</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-title">Contacto</div>
+            <div class="contact-grid">
+                <aside class="contact-card">
+                    <h3>Agendemos tu sesión</h3>
+                    <p>Escríbenos para reservar fecha, consultar precios o pedir una idea personalizada. Respondemos rápido y con todo el asesoramiento que necesitas.</p>
+                    <div class="contact-info">
+                        <div>
+                            <strong>Dirección</strong>
+                            <span>18 de julio 1344, Montevideo - Uruguay</span>
+                        </div>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <span> 2365 778 665 </span>
+                        </div>
+                        <div>
+                            <strong>Email</strong>
+                            <span>tatto@angillastudio.com.uy</span>
+                        </div>
+                    </div>
+                </aside>
+                <form class="contact-card" action="#" method="post">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Nombre" required />
+                        <input type="email" name="email" placeholder="Email" required />
+                    </div>
+                    <input type="text" name="subject" placeholder="¿Qué estilo quieres?" required />
+                    <textarea name="message" placeholder="Cuéntanos tu idea, tamaño y ubicación" required></textarea>
+                    <button class="submit-btn" type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">Angilla Tattoo Studio © 2026 | Diseño oscuro y moderno para tu próximo tatuaje.</div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const themeToggle = document.getElementById('themeToggle');
+        const body = document.body;
+
+        const applyTheme = theme => {
+            body.classList.toggle('light', theme === 'light');
+            themeToggle.textContent = theme === 'light' ? 'Modo oscuro' : 'Modo claro';
+            localStorage.setItem('angilla-theme', theme);
+        };
+
+        const savedTheme = localStorage.getItem('angilla-theme');
+        applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+
+        themeToggle.addEventListener('click', () => {
+            const nextTheme = body.classList.contains('light') ? 'dark' : 'light';
+            applyTheme(nextTheme);
+        });
+
+        const updateMenuState = isOpen => {
+            burger.classList.toggle('active', isOpen);
+            mobileMenu.classList.toggle('open', isOpen);
+            body.classList.toggle('menu-open', isOpen);
+            burger.setAttribute('aria-expanded', String(isOpen));
+            burger.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+        };
+
+        updateMenuState(false);
+
+        burger.addEventListener('click', () => {
+            updateMenuState(!mobileMenu.classList.contains('open'));
+        });
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                updateMenuState(false);
+            });
+        });
+    </script>
+</body>
+</html>
